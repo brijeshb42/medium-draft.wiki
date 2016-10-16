@@ -47,8 +47,8 @@ customeStyleMap`(if you are using those). Some of the values are `BOLD`, `ITALIC
 
 So to have a toolbar that has the following buttons-
 
-| H1 | QUOTE | UL | B | I | U | # |
-|----|-------|----|---|---|---|---|
+| H1 | Q | UL | B | I | U | # |
+|----|---|----|---|---|---|---|
 
 You will have to use the following code -
 
