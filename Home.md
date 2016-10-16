@@ -14,7 +14,7 @@ A medium like rich text editor built upon draft-js with an emphasis on eliminati
 * `<script type="text/javascript" src="https://unpkg.com/medium-draft@0.3.10/dist/medium-draft.js"></script>`
 * **medium-draft** will be available as `MediumDraft` in the global `window` object.
 
-> When using in browser, make sure that you have also included the javscript for `React`, `ReactDOM`, `Immutable` and `Draft.js`.
+> When using in browser, make sure that you have also included the javascript for `React`, `ReactDOM`, `Immutable` and `Draft.js`.
 
 ## Usage
 
