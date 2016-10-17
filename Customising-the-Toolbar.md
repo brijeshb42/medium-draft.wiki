@@ -16,7 +16,7 @@ The default toolbar of `medium-draft` comes with the following options for editi
 
 By design, everything else can be customised except the link button.
 
-The `Editor` of `medium-draft` accepts 2 props
+The `Editor` of `medium-draft` accepts 2 props for customising toolbar
 
 1. `blockButtons`
 
