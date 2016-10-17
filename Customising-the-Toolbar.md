@@ -30,7 +30,7 @@ The `Editor` of `medium-draft` accepts 2 props for customising toolbar
       description: 'Heading 3',
     }
     ```
-    - `label` is what is shown int the toolbar
+    - `label` is what is shown in the toolbar
     - `style` is the block type that the selected text block should convert to when that button is clicked
     - `icon` it is for future use with font-awesome when one can use fa icons in toolbar isntead of text labels
     - `description` is what is shown as a tooltip when user hovers over the button in the toolbar
