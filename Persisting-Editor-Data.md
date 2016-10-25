@@ -18,9 +18,17 @@ If the DB that you are using supports any kind of JSON/Binary JSON, you can save
 
 And when you have to refill the editor when the user reloads it, you can fetch the json that you saved previously and then use `convertFromRaw` to convert it to `ContentState` an then set it as your `editorState` - 
 
+#### Using `medium-draft`'s utility function
+const blockData = JSON.parse(previouslySavedDataFromServer());
+this.setState({
+  editorState: createEditorState(blockData),
+});
+
+#### Using Draft's functions
 ```javascript
 const blockData = JSON.parse(previouslySavedDataFromServer());
 this.setState({
   editorState: EditorState.push(this.state.editorState, convertFromRaw(blockData))
 });
 ```
+
