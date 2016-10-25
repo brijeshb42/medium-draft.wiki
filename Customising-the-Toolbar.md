@@ -42,7 +42,9 @@ The `Editor` of `medium-draft` accepts 2 props for customising toolbar
     It also accepts an array of objects with the same structure as above. Only difference is the the value of `style`. The value of `style` should be inline styles supported by draft-js or which you have defined in `
 customeStyleMap`(if you are using those). Some of the values are `BOLD`, `ITALIC`, `UNDERLINE`, etc. `medium-draft` has an extra `HIGHLIGHT` style too.
 
-    Example array value can be seen [here](https://github.com/brijeshb42/medium-draft/blob/master/src/components/toolbar.js#L276).
+    Example array value can be seen [here](https://github.com/brijeshb42/medium-draft/blob/master/src/components/toolbar.js#L303).
+
+    Note that if there is a `hyperlink` option in the `inlineButtons` array, it will always appear at the last regardless of its order in that array.
 
 
 So to have a toolbar that has the following buttons-
@@ -97,6 +99,11 @@ class App extends React.Component {
       style: 'underline',
       icon: 'underline',
       description: 'Underline',
+    }, {
+      label: '#',
+      style: 'hyperlink',
+      icon: 'link',
+      description: 'Add a link',
     }];
 
     this.state = {
