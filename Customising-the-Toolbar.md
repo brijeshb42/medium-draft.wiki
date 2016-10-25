@@ -44,7 +44,7 @@ customeStyleMap`(if you are using those). Some of the values are `BOLD`, `ITALIC
 
     Example array value can be seen [here](https://github.com/brijeshb42/medium-draft/blob/master/src/components/toolbar.js#L303).
 
-    Note that if there is a `hyperlink` option in the `inlineButtons` array, it will always appear at the last regardless of its order in that array.
+    Note that due to difference in its behaviour, if there is a `hyperlink` option in the `inlineButtons` array, it will always appear at the last regardless of its order in that array.
 
 
 So to have a toolbar that has the following buttons-
@@ -96,7 +96,7 @@ class App extends React.Component {
       description: 'Italic',
     }, {
       label: 'U',
-      style: 'underline',
+      style: 'UNDERLINE',
       icon: 'underline',
       description: 'Underline',
     }, {
