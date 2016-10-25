@@ -35,7 +35,7 @@ The `Editor` of `medium-draft` accepts 2 props for customising toolbar
     - `icon` it is for future use with font-awesome when one can use fa icons in toolbar instead of text labels
     - `description` is what is shown as a tooltip when user hovers over the button in the toolbar
 
-    Example array value can be seen [here](https://github.com/brijeshb42/medium-draft/blob/master/src/components/toolbar.js#L239).
+    Example array value can be seen [here](https://github.com/brijeshb42/medium-draft/blob/master/src/components/toolbar.js#L271).
 
 2. `inlineButtons`
 
