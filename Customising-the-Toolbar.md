@@ -144,3 +144,8 @@ class App extends React.Component {
   }
 };
 ```
+
+
+### Disabling toolbar altogether.
+
+If you do not want to show the toolbar in your editor, you can pass a `disableToolbar` prop to the `Editor` with a value of `true` to hide the toolbar.
