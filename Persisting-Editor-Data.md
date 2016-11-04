@@ -16,7 +16,7 @@ var editorData = convertToRaw(this.state.editorState.getCurrentContent());
 Here `editorData` will be a Javascript object that has all the information of your current editor data. You can send this value to your server and save it in the DB.
 If the DB that you are using supports any kind of JSON/Binary JSON, you can save the above information directly in that column. But if you don't have that option, you can instead convert the JSON to its string representation either on server or on client and then save that to a normal TEXT/VARCHAR column.
 
-And when you have to refill the editor when the user reloads it, you can fetch the json that you saved previously and then use `convertFromRaw` to convert it to `ContentState` an then set it as your `editorState` - 
+And when you have to refill the editor when the user reloads it, you can fetch the json that you saved previously and then use `convertFromRaw` to convert it to `ContentState` and then set it as your `editorState` - 
 
 #### Using `medium-draft`'s utility function
 const blockData = JSON.parse(previouslySavedDataFromServer());
@@ -25,6 +25,7 @@ this.setState({
 });
 
 #### Using Draft's functions
+
 ```javascript
 const blockData = JSON.parse(previouslySavedDataFromServer());
 this.setState({
